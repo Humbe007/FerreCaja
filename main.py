@@ -1,3 +1,4 @@
+
 catalogo = { 
     "T001":  {"nombre": 'Tuerca 1/4"',     "precio": 5,   "stock": 200},
     "T002":  {"nombre": 'Tuerca 3/8"',     "precio": 6,   "stock": 120},
@@ -26,7 +27,7 @@ listado_de_cantidades = {
 
 print ("Catalogo:")
 for item in catalogo:
-    print(f"Código: {item}\t" + f"Objeto: {catalogo[item]["nombre"]}\t" + f"Precio: {catalogo[item]["precio"]} MXN$")
+    print(f"Código: {item}\t" + f"Objeto: {catalogo[item]["nombre"]}\t" + f"Precio: ${catalogo[item]["precio"]} MXN")
 
 while True:
     
@@ -54,6 +55,7 @@ while True:
     
         
     
+print(listado_de_cantidades)
 
 compras = {}
 

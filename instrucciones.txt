@@ -1,6 +1,0 @@
-Proyecto v0.1: catálogo y ticket
-Catálogo de 10 productos en un diccionario 
-(código, nombre, precio y stock). El usuario 
-escribe código y cantidad las veces que quiera,
- y al final se imprime un ticket con 
- productos, subtotal, IVA y total.

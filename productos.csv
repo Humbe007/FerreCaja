@@ -1,0 +1,11 @@
+codigo,nombre,precio,stock
+T001,"Tuerca 1/4""",5,200
+T002,"Tuerca 3/8""",6,120
+M001,Martillo,150,20
+TO001,"Tornillo 1/4""",4,60
+TO002,"Tornillo 3/8""",5,80
+S001,Hoja de segueta,10,42
+MS001,Motosierra,940,4
+D001,Desarmador cruz,45,35
+P001,Pinzas de corte,110,18
+C001,Cinta métrica,75,25

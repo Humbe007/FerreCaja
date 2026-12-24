@@ -1,0 +1,28 @@
+Lo que tienes que hacer:
+
+Crea productos.csv con tus 10 productos. Una línea por producto, con código, nombre, precio y stock.
+Borra el diccionario catalogo escrito en el código. Ahora tu programa lo arma al iniciar, leyendo productos.csv.
+Guarda cada venta. Al imprimir el ticket, agrega una línea al final de ventas.csv con el folio, la fecha y la hora, y el total.
+El folio sube de uno en uno. La primera venta es 1, la siguiente 2, y así. Lo sacas del último folio de ventas.csv. Si el archivo no existe todavía, empiezas en 1.
+No borres las ventas anteriores. Si cierras el programa y lo vuelves a abrir, las ventas de antes siguen ahí.
+No dejes que truene. Si el código no existe, o la cantidad no es un número o es menor a 1, avisa y vuelve a preguntar.
+
+Así se ven los archivos:
+
+productos.csv (lo escribes tú):
+
+codigo,nombre,precio,stock
+T001,Tuerca 1/4,5,200
+M001,Martillo,150,20
+
+ventas.csv (lo escribe tu programa):
+
+folio,fecha,total
+1,2026-12-24 15:50,272.60
+2,2026-12-24 16:05,1090.40
+
+Está terminado cuando:
+
+Agregas un producto nuevo en productos.csv y aparece en el catálogo sin tocar el código.
+Haces 2 ventas, cierras el programa, haces otra, y ventas.csv tiene las 3 con folios 1, 2 y 3.
+Escribes un código falso, letras o un número negativo, y el programa avisa en lugar de tronar.

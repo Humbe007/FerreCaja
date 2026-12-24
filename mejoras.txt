@@ -1,0 +1,15 @@
+Problemas:
+    [] Si ingresas un id inexistente(o en minusculas o 
+    con espacios) lanza KeyError 
+    [] El programa acepta cantidades negativas o 0, 
+     no deberia hacerlo. Mas bien deberia dar la opción de 
+     "Eliminar" para modificar la cantidad final.
+    [] Si agregas una cantidad que no es un número 
+    da ValueError, se agrega con try/except.
+
+Inescalabilidad:
+[]  listado_de_cantidades es innecesario, es 
+    mejor eliminarlo y usar solo catalogo
+[]  IVA se escribe a mano, debe declararse 
+    una variable IVA = 0.16 y reutilizarse, 
+    asi cambias solo la variable y no línea por línea
