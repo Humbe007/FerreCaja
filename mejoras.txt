@@ -6,10 +6,11 @@ Problemas:
      "Eliminar" para modificar la cantidad final.
     [] Si agregas una cantidad que no es un número 
     da ValueError, se agrega con try/except.
+    []  Si usas listado_de_cantidades, entonces al agregar un producto en productos.csv
+    también tienes que actualizar listado_de_cantidade, es mejor eliminarlo. 
 
 Inescalabilidad:
-[]  Listado_de_cantidades es innecesario, es 
-    mejor eliminarlo y usar solo catalogo
+
 []  IVA se escribe a mano, debe declararse 
     una variable IVA = 0.16 y reutilizarse, 
     asi cambias solo la variable y no línea por línea
