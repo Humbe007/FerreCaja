@@ -1,10 +1,9 @@
 Problemas:
-    [] Si ingresas un id inexistente(o en minusculas o 
-    con espacios) lanza KeyError 
-    [] El programa acepta cantidades negativas o 0, 
-     no deberia hacerlo. Mas bien deberia dar la opción de 
-     "Eliminar" para modificar la cantidad final.
-    [] Si agregas una cantidad que no es un número 
+    [H] Si ingresas un id inexistente(o en minusculas o 
+    con espacios) lanza KeyError y lo maneja correctamente(pidiendo la información de nuevo)
+    [H] El programa acepta cantidades negativas o 0, 
+     no deberia hacerlo.
+    [H] Si agregas una cantidad que no es un número 
     da ValueError, se agrega con try/except.
     [H]  Si usas listado_de_cantidades, entonces al agregar un producto en productos.csv
     también tienes que actualizar listado_de_cantidade, es mejor eliminarlo. 
