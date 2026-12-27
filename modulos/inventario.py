@@ -9,7 +9,7 @@ def imprimir_menu(inventario_df):
     Pide los objetos a comprar y registra en un dataframe:
     nombre(del objeto), cantidad, total
     
-    return a df
+    return a df = {"nombre": [], "cantidad": [], "total": []}
     """
     
     ventas = pd.DataFrame({"nombre": [], "cantidad": [], "total": []})

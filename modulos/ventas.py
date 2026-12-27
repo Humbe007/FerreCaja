@@ -19,4 +19,13 @@ def guardar_venta(ruta_archivo_ventas,fecha,total):
     ventas_df.to_csv(ruta_archivo_ventas,mode="a",header=False,index=False)
     
  
+def importes(ventas,IVA):
+    """
+    return subtotal,iva,total
+    """
     
+    subtotal = round(ventas["total"].sum(),2)
+    iva = round(subtotal*IVA,2)
+    total = round(subtotal + iva,2)
+    
+    return subtotal,iva,total
