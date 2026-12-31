@@ -1,5 +1,6 @@
 from datetime import datetime
-
+from rich.table import Table
+from rich.console import Console
 def actual_time():
     """
     Return the time for ticket and sells.
@@ -26,3 +27,20 @@ Time:\t{ticket_time}
         Total = ${total}
     """
     print(ticket)
+    
+def generar_tabla(csv_datos):
+    consola = Console()
+    inventario_tabla = Table(title="Inventario")
+    inventario_tabla.add_column("Código")
+    inventario_tabla.add_column("Modelo")
+    inventario_tabla.add_column("Precio")
+    inventario_tabla.add_column("Stock")
+        
+    for codigo,fila in csv_datos.iterrows():
+        codigo = codigo
+        nombre = fila["nombre"]        
+        precio = fila["precio"]
+        stock = fila["stock"]
+        inventario_tabla.add_row(codigo,nombre,str(precio),str(stock))
+    
+    consola.print(inventario_tabla)

@@ -15,11 +15,8 @@ ticket_time,ventas_time = uti.actual_time()
 # ---
 csv = iv.leer_csv(ruta_productos)
 
-
 # Imprimiendo el catálogo al usuario
-
-print ("Catalogo:")
-print(csv)
+uti.generar_tabla(csv)
 
 # Pidiendo datos de venta
 ventas = iv.imprimir_menu(csv)
